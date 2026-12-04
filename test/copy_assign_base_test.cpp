@@ -6,6 +6,7 @@
 #include "union_access.h"
 
 #include <type_traits>
+#include <utility>
 
 #include <gtest/gtest.h>
 
