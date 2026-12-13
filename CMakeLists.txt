@@ -4,7 +4,7 @@ project(bc_expected
   VERSION 1.3
 )
 
-option(BCEXPECTED_BUILD_TESTS "Build the unit tests" ON)
+option(BCEXPECTED_BUILD_TESTS "Build the unit tests" ${PROJECT_IS_TOP_LEVEL})
 
 include(FetchContent)
 FetchContent_Declare(
