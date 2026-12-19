@@ -14,7 +14,6 @@
 
 using namespace bc;
 
-// NOLINTBEGIN(*-avoid-magic-numbers): Test values
 // NOLINTBEGIN(clang-analyzer-cplusplus.Move)
 
 TEST(expected, member_access_operator) {
@@ -2074,4 +2073,3 @@ TEST(expected, comparison_with_unexpected_E) {
 }
 
 // NOLINTEND(clang-analyzer-cplusplus.Move)
-// NOLINTEND(*-avoid-magic-numbers): Test values

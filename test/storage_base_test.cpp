@@ -25,7 +25,6 @@ using B_void_trivial = detail::expected_storage_base<void, Err_trivial>;
 
 } // namespace
 
-// NOLINTBEGIN(*-avoid-magic-numbers): Test values
 // NOLINTBEGIN(clang-analyzer-cplusplus.Move)
 
 TEST(expected_storage_base, type_traits) {
@@ -362,4 +361,3 @@ TEST(expected_storage_base, unexpect_t_initializer_list_constructor) {
 }
 
 // NOLINTEND(clang-analyzer-cplusplus.Move)
-// NOLINTEND(*-avoid-magic-numbers): Test values

@@ -31,7 +31,6 @@ using B_void_throw_2 = detail::expected_move_assign_base<void, Err_throw_2>;
 
 } // namespace
 
-// NOLINTBEGIN(*-avoid-magic-numbers): Test values
 // NOLINTBEGIN(clang-analyzer-cplusplus.Move)
 
 TEST(expected_move_assign_base, type_traits) {
@@ -145,4 +144,3 @@ TEST(expected_move_assign_base, move_assignment_operator_void) {
 }
 
 // NOLINTEND(clang-analyzer-cplusplus.Move)
-// NOLINTEND(*-avoid-magic-numbers): Test values

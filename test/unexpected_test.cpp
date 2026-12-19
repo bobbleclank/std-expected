@@ -12,7 +12,6 @@
 
 using namespace bc;
 
-// NOLINTBEGIN(*-avoid-magic-numbers): Test values
 // NOLINTBEGIN(clang-analyzer-cplusplus.Move)
 
 TEST(unexpected, value) {
@@ -252,4 +251,3 @@ TEST(unexpected, equality_operators) {
 }
 
 // NOLINTEND(clang-analyzer-cplusplus.Move)
-// NOLINTEND(*-avoid-magic-numbers): Test values

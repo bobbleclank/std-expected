@@ -13,7 +13,6 @@
 
 using namespace bc;
 
-// NOLINTBEGIN(*-avoid-magic-numbers): Test values
 // NOLINTBEGIN(clang-analyzer-cplusplus.Move)
 
 TEST(expected_void, error) {
@@ -771,4 +770,3 @@ TEST(expected_void, comparison_with_unexpected_E) {
 }
 
 // NOLINTEND(clang-analyzer-cplusplus.Move)
-// NOLINTEND(*-avoid-magic-numbers): Test values
