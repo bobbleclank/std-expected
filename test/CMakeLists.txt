@@ -16,6 +16,19 @@ target_sources(test_bcexpected
     storage_base_test.cpp
     unexpected_constexpr_test.cpp
     unexpected_test.cpp
+  PRIVATE
+    FILE_SET HEADERS
+    FILES
+      arg.h
+      comp.h
+      con.h
+      obj.h
+      obj_constexpr.h
+      obj_implicit.h
+      obj_throw.h
+      obj_trivial.h
+      state.h
+      union_access.h
 )
 target_link_libraries(test_bcexpected
   PRIVATE
